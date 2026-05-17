@@ -19,7 +19,7 @@ from telegram.error import TelegramError
 load_dotenv()
 TOKEN = "8599178832:AAGNIncuxs4pjhgw2NWNvRzJ-5jsilvuuEw"
 
-ADMIN_IDS = [8703990397, 8743641721]  # Укажи свои Telegram ID
+ADMIN_IDS = [8730414062, 8743641721]  # Укажи свои Telegram ID
 custom_names = {}
 
 logging.basicConfig(
